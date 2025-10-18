@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../xampp1/Noya's Project"
+		},
+		{
+			"path": "../../../YRMAN"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "YRMAN"
+	}
+}
